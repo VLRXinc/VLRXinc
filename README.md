@@ -1,14 +1,31 @@
 <div align="center">
-  <img src="banner.svg" width="100%" alt="VLRX — agents, security, deterministic worlds" />
+  <img src="banner.svg" width="100%" alt="VLRX — research in autonomous environments, cybersecurity and automation" />
 </div>
 
 ## > whoami
 
-I build where **autonomous agents**, **security tooling** and **deterministic worlds** overlap. My default mode: take a messy problem, strip it down to a clean model, then ship the sharpest version of it.
+I research **autonomous environments** and build the sharp tools around them: **cybersecurity** that assumes nothing, **automation** that removes the repetitive layer, and deterministic systems that replay exactly.
 
-I care about local-first tools, readable architecture and systems that produce the same result every run. Most days I am somewhere between a terminal tab and a half-finished prototype.
+My default mode: isolate the environment, instrument it, break the model, then turn what survives into a clean tool. I like local-first software, observable behavior and systems that produce the same result every run.
 
 > Make it deterministic. Make it fast. Make it yours.
+
+## > research --focus
+
+**Research question:** how do autonomous environments behave when every input, boundary and failure is observable and repeatable?
+
+- **Autonomous environments** — sandboxed testbeds, tool boundaries, orchestration and behavior you can inspect instead of guess.
+- **Cybersecurity** — recon, attack-surface mapping, audit and offensive-security tooling for isolated, authorized labs. Repeatable method over one-off tricks.
+- **Automation** — local-first pipelines, deterministic builds and sharp feedback loops that collapse manual work into one command.
+
+Research that leaves artifacts you can run: prototypes, test harnesses, instrumented experiments and tools that make the next experiment cheaper.
+
+```text
+$ cat research.log
+[focus]  autonomous environments · cybersecurity · automation
+[method] isolate → instrument → break → replay
+[rule]   if it cannot be reproduced, it is not understood
+```
 
 ## > stack --list
 
@@ -34,12 +51,12 @@ I care about local-first tools, readable architecture and systems that produce t
 ## > focus --areas
 
 <div align="center">
-  <img src="focus.svg" width="100%" alt="Focus areas: agents, security, simulation, systems" />
+  <img src="focus.svg" width="100%" alt="Focus areas: autonomous environments, cybersecurity, simulation, automation" />
 </div>
 
 ## > ping
 
-Open to interesting problems, sharp collaborations and things that should not work but do.
+Open to research collaborations, sharp security problems and automation that deletes a whole class of manual work.
 
 <div>
   <a href="https://github.com/VLRXinc">
@@ -48,5 +65,5 @@ Open to interesting problems, sharp collaborations and things that should not wo
 </div>
 
 <div align="center">
-  <sub><code>exit 0</code> — built in the terminal, tuned by hand</sub>
+  <sub><code>exit 0</code> — research-driven, built in the terminal, tuned by hand</sub>
 </div>
