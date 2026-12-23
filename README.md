@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="banner.svg" width="100%" alt="VLRX — research in autonomous environments, cybersecurity and automation" />
+  <img src="banner.svg" width="100%" alt="VLRX — research, cybersecurity and automation" />
 </div>
 
 ## > whoami
 
-I research **autonomous environments** and build the sharp tools around them: **cybersecurity** that assumes nothing, **automation** that removes the repetitive layer, and deterministic systems that replay exactly.
+I research and build where **cybersecurity**, **automation** and **autonomous environments** meet — systems that stay observable, deterministic and fast.
 
-My default mode: isolate the environment, instrument it, break the model, then turn what survives into a clean tool. I like local-first software, observable behavior and systems that produce the same result every run.
+My default mode: isolate the problem, model it cleanly, break it under controlled conditions, then ship the sharpest tool that survives. Local-first software, readable architecture, reproducible runs.
 
 > Make it deterministic. Make it fast. Make it yours.
 
 ## > research --focus
 
-**Research question:** how do autonomous environments behave when every input, boundary and failure is observable and repeatable?
+**Research question:** what makes a complex environment observable, secure and reproducible under pressure?
 
-- **Autonomous environments** — sandboxed testbeds, tool boundaries, orchestration and behavior you can inspect instead of guess.
+- **Autonomous environments** — controlled testbeds, clear boundaries and experiments you can inspect instead of guess.
 - **Cybersecurity** — recon, attack-surface mapping, audit and offensive-security tooling for isolated, authorized labs. Repeatable method over one-off tricks.
 - **Automation** — local-first pipelines, deterministic builds and sharp feedback loops that collapse manual work into one command.
 
@@ -22,7 +22,7 @@ Research that leaves artifacts you can run: prototypes, test harnesses, instrume
 
 ```text
 $ cat research.log
-[focus]  autonomous environments · cybersecurity · automation
+[focus]  research · cybersecurity · automation
 [method] isolate → instrument → break → replay
 [rule]   if it cannot be reproduced, it is not understood
 ```
@@ -51,7 +51,7 @@ $ cat research.log
 ## > focus --areas
 
 <div align="center">
-  <img src="focus.svg" width="100%" alt="Focus areas: autonomous environments, cybersecurity, simulation, automation" />
+  <img src="focus.svg" width="100%" alt="Focus areas: research, cybersecurity, simulation, automation" />
 </div>
 
 ## > ping
