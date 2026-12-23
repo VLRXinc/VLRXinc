@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 328" width="1000" height="328" role="img" aria-label="Focus areas: agents, security, simulation, systems">
+  <title>Focus areas</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8fa3bf" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <style>
+      .t { font-family: 'DejaVu Sans Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .d { font-family: system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="998.5" height="326.5" rx="14" fill="#090b0f" stroke="#1f2733" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="998.5" height="326.5" rx="14" fill="url(#grid)"/>
+
+  <!-- 01 AGENTS -->
+  <g>
+    <rect x="24" y="24" width="464" height="132" rx="10" fill="#0f131b" stroke="#222b39" stroke-width="1.2"/>
+    <rect x="24" y="24" width="5" height="132" rx="2.5" fill="#c8ff00"/>
+    <text class="t" x="50" y="58" font-size="15" font-weight="700" fill="#c8ff00">01</text>
+    <text class="t" x="84" y="58" font-size="19" font-weight="700" letter-spacing="2.2" fill="#efede4">AGENTS</text>
+    <g class="d" font-size="15" fill="#9aa6b8">
+      <text x="50" y="84">Autonomous research, tool use</text>
+      <text x="50" y="105">and orchestration — observable</text>
+      <text x="50" y="126">by design.</text>
+    </g>
+    <g stroke="#c8ff00" stroke-width="1.6" fill="none" opacity=".75">
+      <circle cx="438" cy="58" r="6"/><circle cx="418" cy="86" r="4"/><circle cx="448" cy="94" r="4"/><circle cx="456" cy="70" r="3"/>
+      <path d="M433 62L421 82M442 62L453 68M441 62L447 90M421 89L444 93"/>
+    </g>
+  </g>
+
+  <!-- 02 SECURITY -->
+  <g>
+    <rect x="512" y="24" width="464" height="132" rx="10" fill="#0f131b" stroke="#222b39" stroke-width="1.2"/>
+    <rect x="512" y="24" width="5" height="132" rx="2.5" fill="#22d3ee"/>
+    <text class="t" x="538" y="58" font-size="15" font-weight="700" fill="#22d3ee">02</text>
+    <text class="t" x="572" y="58" font-size="19" font-weight="700" letter-spacing="2.2" fill="#efede4">SECURITY</text>
+    <g class="d" font-size="15" fill="#9aa6b8">
+      <text x="538" y="84">Offensive labs, recon and audit</text>
+      <text x="538" y="105">tooling for isolated,</text>
+      <text x="538" y="126">authorized environments.</text>
+    </g>
+    <g stroke="#22d3ee" stroke-width="1.6" fill="none" opacity=".75">
+      <path d="M924 50L946 58V78C946 92 936 102 924 108C912 102 902 92 902 78V58Z"/>
+      <path d="M924 66V86M914 76H934"/>
+    </g>
+  </g>
+
+  <!-- 03 SIMULATION -->
+  <g>
+    <rect x="24" y="172" width="464" height="132" rx="10" fill="#0f131b" stroke="#222b39" stroke-width="1.2"/>
+    <rect x="24" y="172" width="5" height="132" rx="2.5" fill="#ff4fd8"/>
+    <text class="t" x="50" y="206" font-size="15" font-weight="700" fill="#ff4fd8">03</text>
+    <text class="t" x="84" y="206" font-size="19" font-weight="700" letter-spacing="2.2" fill="#efede4">SIMULATION</text>
+    <g class="d" font-size="15" fill="#9aa6b8">
+      <text x="50" y="232">Deterministic game logic, pixel</text>
+      <text x="50" y="253">worlds and systems that replay</text>
+      <text x="50" y="274">exactly.</text>
+    </g>
+    <g fill="#ff4fd8" opacity=".78">
+      <rect x="418" y="210" width="10" height="10"/><rect x="433" y="210" width="10" height="10" opacity=".55"/><rect x="448" y="210" width="10" height="10"/>
+      <rect x="418" y="225" width="10" height="10" opacity=".55"/><rect x="433" y="225" width="10" height="10"/><rect x="448" y="225" width="10" height="10" opacity=".55"/>
+      <rect x="418" y="240" width="10" height="10"/><rect x="433" y="240" width="10" height="10" opacity=".55"/><rect x="448" y="240" width="10" height="10"/>
+    </g>
+  </g>
+
+  <!-- 04 SYSTEMS -->
+  <g>
+    <rect x="512" y="172" width="464" height="132" rx="10" fill="#0f131b" stroke="#222b39" stroke-width="1.2"/>
+    <rect x="512" y="172" width="5" height="132" rx="2.5" fill="#efede4"/>
+    <text class="t" x="538" y="206" font-size="15" font-weight="700" fill="#efede4">04</text>
+    <text class="t" x="572" y="206" font-size="19" font-weight="700" letter-spacing="2.2" fill="#efede4">SYSTEMS</text>
+    <g class="d" font-size="15" fill="#9aa6b8">
+      <text x="538" y="232">Local-first apps, sharp interfaces</text>
+      <text x="538" y="253">and fast feedback loops —</text>
+      <text x="538" y="274">built to stay yours.</text>
+    </g>
+    <g stroke="#efede4" stroke-width="1.8" fill="none" opacity=".7">
+      <path d="M916 210L902 222L916 234M932 210L946 222L932 234"/>
+      <path d="M920 216H918L912 228H910" opacity=".5"/>
+    </g>
+  </g>
+</svg>
